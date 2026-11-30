@@ -1,0 +1,42 @@
+31 DÍAS CONTIGO — Calendario de Adviento 2026
+Personalizado para Mi negro, de Karen.
+
+CONTENIDO
+- index.html: página del calendario.
+- styles.css: diseño romántico elegante en vino y dorado.
+- script.js: 31 sorpresas y desbloqueo diario.
+- assets/: carpetas para fotos, audios y música.
+
+CÓMO PERSONALIZAR FOTOS Y AUDIO
+Reemplaza los archivos de ejemplo por tus propios archivos, conservando exactamente estos nombres:
+Fotos:
+  assets/fotos/recuerdo-02.jpg
+  assets/fotos/recuerdo-08.jpg
+  assets/fotos/recuerdo-17.jpg
+Vídeos:
+  assets/fotos/video-11.mp4
+Audios:
+  assets/audio/audio-03.mp3
+  assets/audio/audio-19.mp3
+Música:
+  assets/musica/cancion-05.mp3
+  assets/musica/cancion-14.mp3
+
+Puedes usar JPG/PNG para fotos y MP3 para audio/música. Para cambiar la extensión o los textos, edita script.js y busca el día correspondiente.
+No se incluyen fotos, grabaciones ni canciones con derechos de terceros: debes añadir tus propios archivos o música que tengas permiso para compartir.
+
+PROBAR EN TU DISPOSITIVO
+Abre index.html en un navegador moderno. Antes de diciembre de 2026 verás todas las puertas bloqueadas. Para revisar el diseño antes de esa fecha, puedes cambiar temporalmente la función ecuadorDay() en script.js para que devuelva 24; vuelve a dejarla como estaba antes de publicar.
+
+PUBLICAR GRATIS CON GITHUB PAGES
+1. Crea una cuenta gratuita en github.com e inicia sesión.
+2. Crea un repositorio nuevo, por ejemplo: 24-dias-contigo.
+3. Sube el contenido de esta carpeta al repositorio (index.html debe quedar en la raíz).
+4. En Settings > Pages, elige Deploy from a branch.
+5. Selecciona la rama main y la carpeta / (root), guarda.
+6. Espera a que GitHub Pages publique y comparte el enlace que te muestra.
+
+IMPORTANTE SOBRE PRIVACIDAD Y DESBLOQUEO
+GitHub Pages publica el contenido como sitio estático. El bloqueo por fecha se controla en el navegador y sirve como experiencia de calendario, no como protección segura: una persona con conocimientos técnicos podría inspeccionar los archivos o cambiar la fecha del dispositivo. Los archivos multimedia subidos al repositorio también serán públicos. No subas contenido íntimo, privado o que no quieras que otras personas puedan ver.
+La fecha se calcula con la zona horaria America/Guayaquil. Las puertas se abren el día correspondiente de diciembre de 2026.
+\nARCHIVO MULTIMEDIA ADICIONAL PARA EL DÍA 25–31\n  assets/fotos/recuerdo-25.jpg\n  assets/audio/audio-27.mp3\n

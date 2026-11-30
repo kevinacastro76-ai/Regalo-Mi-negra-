@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#35131f">
+  <title>24 días contigo · Para Mi negro</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="hero">
+    <div class="eyebrow">UN REGALO DE KAREN PARA</div>
+    <h1>31 días <em>contigo</em></h1>
+    <p class="dedication">“Este diciembre quiero regalarte 24 pequeños motivos para sonreír.”</p>
+    <div class="recipient">Para <strong>Mi negro</strong> <span>✦</span> Con cariño, Karen</div>
+    <div class="progress-wrap">
+      <div class="progress-label"><span id="progressText">0 de 31 puertas abiertas</span><span id="todayText">Diciembre 2026</span></div>
+      <div class="progress-track"><div id="progressBar" class="progress-bar"></div></div>
+    </div>
+  </header>
+
+  <main>
+    <section class="intro">
+      <span class="ornament">✧</span>
+      <h2>Un pequeño detalle cada día</h2>
+      <p>Vuelve cada día para descubrir una nueva sorpresa. Las puertas se abren según la fecha de Ecuador.</p>
+    </section>
+    <section id="calendar" class="calendar" aria-label="Calendario de Adviento"></section>
+    <section class="note">
+      <div class="note-icon">♡</div>
+      <div><h3>Un diciembre para recordar</h3><p>Guarda este enlace y vuelve cada día. La última puerta tiene un mensaje especial.</p></div>
+    </section>
+  </main>
+
+  <footer>Hecho con cariño por Karen <span>✦</span> Navidad 2026</footer>
+
+  <div id="modal" class="modal" aria-hidden="true">
+    <div class="modal-backdrop" data-close></div>
+    <article class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="close" type="button" aria-label="Cerrar" data-close>×</button>
+      <div id="modalDay" class="modal-day"></div>
+      <div class="modal-sparkle">✧</div>
+      <h2 id="modalTitle"></h2>
+      <div id="modalContent" class="modal-content"></div>
+      <div class="modal-sign">Con cariño, Karen ♡</div>
+    </article>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
